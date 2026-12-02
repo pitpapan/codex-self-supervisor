@@ -1,0 +1,20 @@
+{
+  "name": "codex-self-supervisor",
+  "interface": {
+    "displayName": "Codex Self-Supervisor"
+  },
+  "plugins": [
+    {
+      "name": "codex-self-supervisor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-self-supervisor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

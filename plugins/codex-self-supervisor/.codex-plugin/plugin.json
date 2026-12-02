@@ -1,0 +1,36 @@
+{
+  "name": "codex-self-supervisor",
+  "version": "1.0.0",
+  "description": "让 Codex 独立完成预检、硬门禁、diff 反冗余体检与只读双角色互审闭环，无需外部代理盯盘。",
+  "author": {
+    "name": "Local Workspace"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "self-review",
+    "guardrail",
+    "diff-audit",
+    "anti-bloat"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Self-Supervisor（自监督与反冗余闭环）",
+    "shortDescription": "交卷前本地硬门禁 + diff 体检 + 只读对抗式互审。",
+    "longDescription": "在本地提供多仓库自动汇总、增量 diff 反冗余体检（净增预算、静默 catch、测试断言削弱、禁字段、受保护路径）以及 Worker + 只读 Auditor 闭环编排，让 Codex 自己完成高质量交付与减法审查。",
+    "developerName": "Local Workspace",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Local",
+      "Guardrail"
+    ],
+    "brandColor": "#2563EB",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "defaultPrompt": [
+      "$codex-self-supervisor 自检当前改动：运行 audit_delivery.py --check-diff 并按减法清单清理冗余。",
+      "$codex-self-supervisor 只读审校当前 git diff：不要修改文件，按文件:行号列出冗余和潜在错误。",
+      "$codex-self-supervisor 使用 run_codex_loop.py 对当前工单执行 Worker + 硬门禁 + 只读 Auditor 闭环。"
+    ]
+  }
+}
